@@ -1,0 +1,2 @@
+2026-07-04T14:34:35.273257Z  INFO helix::db::connection: Connected to Postgres
+2026-07-04T14:34:35.273904Z  INFO helix: Connected to the database
